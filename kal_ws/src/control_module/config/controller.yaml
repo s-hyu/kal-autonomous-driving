@@ -1,0 +1,66 @@
+control_module:
+  ros__parameters:
+    trajectory_topic: /trajectory
+    ego_state_topic: /state/ego
+    planning_state_topic: /planning/state
+    command_topic: /anicar/mux/ackermann_cmd_mux/input/path_follow
+
+    map_frame: map
+    vehicle_frame: vehicle_rear_axle
+
+    control_loop_rate: 20.0
+    trajectory_timeout: 0.5
+    ego_state_timeout: 0.2
+    fallback_reference_speed: 0.7
+    fallback_trajectory_dt: 0.1
+    lane_change_stanley_gain_scale: 1.8
+    lane_change_heading_gain_scale: 1.4
+    lane_change_curvature_feedforward_gain: 0.9
+    lane_change_stanley_gain: 0.45
+    lane_change_stanley_heading_gain: 1.0
+    lane_change_steering_rate_limit: 4.0
+    lane_change_steering_angle_max: 0.34
+    publish_debug: true
+
+    # Lateral controller selection: "stanley" or "pure_pursuit" (a.k.a. "pure-pursuit").
+    # Switch this single value to swap controllers; no code changes required.
+    lateral_controller_type: stanley
+
+    # 循迹状态（FOLLOW_LANE 等）：控制点相对后轴前移
+    lane_follow_control_point_offset_m: 0.10
+    # 借道状态（LEFT_BORROW / PASS_OBSTACLE / RETURN_TO_LANE）：控制点前移到前轴
+    # （= wheel_base），标准 Stanley 误差点，转向对横向误差有直接阻尼，抑制过冲
+    lane_change_control_point_offset_m: 0.29
+    # 循迹/借道两套参数（增益 + 控制点前移量）线性过渡时长，避免阶跃切换
+    lane_change_gain_blend_duration: 0.4
+
+    wheel_base: 0.29
+    # 前视点选取的距离区间
+    lookahead_distance_min: 0.32
+    lookahead_distance_max: 0.55
+    # 控制速度越快看多远
+    lookahead_time_gain: 0.12
+    # 控制是否根据前方弯道提前加方向
+    curvature_feedforward_gain: 0.75
+    # 控制弯道时要不要缩短预瞄
+    curvature_lookahead_gain: 0.0
+    steering_rate_limit: 2.6
+
+    stanley_gain: 0.35
+    stanley_softening_gain: 0.45
+    stanley_heading_gain: 0.9
+
+    steering_angle_max: 0.3
+    speed_min: 0.0
+    speed_max: 1.0
+    stop_speed_threshold: 0.05
+
+    acceleration_min: -1.0
+    acceleration_max: 1.0
+    jerk_min: -3.0
+    jerk_max: 3.0
+
+    speed_kp: 1.2
+    speed_ki: 0.0
+    speed_kd: 0.05
+    integral_limit: 1.0

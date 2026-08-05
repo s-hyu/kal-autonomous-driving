@@ -1,0 +1,4647 @@
+header:
+  frame_id: map
+  seq: 0
+  stamp:
+    secs: 1770133509
+    nsecs: 955951560
+poses:
+- header:
+    frame_id: map
+    seq: 0
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8743361299569528
+      y: 1.5312619290628833
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 1
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8759701487371783
+      y: 1.5308324696731903
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 2
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8749915420467482
+      y: 1.5307329348408076
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 3
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8750020438968333
+      y: 1.5312229351575766
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 4
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8770602140371468
+      y: 1.534911471715988
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 5
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.87323125749322
+      y: 1.5314122854945877
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 6
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8749964386563287
+      y: 1.530875482157289
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 7
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8765486397750601
+      y: 1.5335815137882816
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 8
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8757030117251274
+      y: 1.5312990575885554
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 9
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8760130919320723
+      y: 1.534735375181412
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 10
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8745893875756598
+      y: 1.5347388967089268
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 11
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8768741066220618
+      y: 1.5309041487778063
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 12
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8754296529390395
+      y: 1.5306634161033812
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 13
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.875786742561371
+      y: 1.533328496604284
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 14
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.875159257002576
+      y: 1.5340887673468464
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 15
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8754673529779549
+      y: 1.5307779658555913
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 16
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8763033474907196
+      y: 1.5314095012300013
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 17
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8746063118403382
+      y: 1.5310820018542068
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 18
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8768177446925416
+      y: 1.5305561697065955
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 19
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8735207983306588
+      y: 1.5318311808687282
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 20
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8747197899545125
+      y: 1.5306597469964833
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 21
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8735074122775992
+      y: 1.5311343587698623
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 22
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8745055204706331
+      y: 1.5310093438928847
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 23
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8753116681301363
+      y: 1.5316135405927647
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 24
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.876288262812427
+      y: 1.534111729591983
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 25
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8751849847648823
+      y: 1.5306715345875364
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 26
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.874477408519974
+      y: 1.5315134202440486
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 27
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.875882865902489
+      y: 1.5347783186626889
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 28
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8771930740715153
+      y: 1.534771229720285
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 29
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8758103329662152
+      y: 1.5314924460954948
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 30
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8745502949765596
+      y: 1.530731719388747
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 31
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8747330149590866
+      y: 1.5305665260695684
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 32
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8743608090673458
+      y: 1.5312308213861938
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 33
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8762080815974396
+      y: 1.5302029916771354
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 34
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.87528681350513
+      y: 1.5313699171233288
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 35
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8752590775723519
+      y: 1.531443418422914
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 36
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8760491570634938
+      y: 1.5307638795904328
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 37
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8758129875001337
+      y: 1.5344558093932132
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 38
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8740911512586258
+      y: 1.5311375792094126
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 39
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8751100808333796
+      y: 1.530982849630129
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 40
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8772763136325918
+      y: 1.5342703713828225
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 41
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8768546266262562
+      y: 1.5335753470298727
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 42
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.875746106983383
+      y: 1.5341719217413023
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 43
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8755426357544382
+      y: 1.53090120860272
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 44
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8748754217961783
+      y: 1.530684229820719
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 45
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8766756498711241
+      y: 1.5300276402847341
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 46
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8750350116478454
+      y: 1.5344527535966799
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 47
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.875467292522709
+      y: 1.5309228455512245
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 48
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8760058409307796
+      y: 1.5303326741699328
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 49
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8766514112873989
+      y: 1.5322239905783077
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 50
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8757522970781109
+      y: 1.5395845851593337
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 51
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8751268481966399
+      y: 1.5710474337766558
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 52
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8789573574217893
+      y: 1.6251425252231246
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 53
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8815240836673375
+      y: 1.7003471170726938
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 54
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8821930585972453
+      y: 1.7849085335369692
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 55
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8840737138088302
+      y: 1.8765919451527697
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 56
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.882276989280888
+      y: 1.9725171005623667
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 57
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8790475753893543
+      y: 2.0668815209904685
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 58
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8788634744891872
+      y: 2.161977782666554
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 59
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8715425243023078
+      y: 2.257198514516585
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 60
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8664123147895628
+      y: 2.350861304527258
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 61
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8629466144006595
+      y: 2.442018303882256
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 62
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8576174385603474
+      y: 2.532376862213323
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 63
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8526201602794294
+      y: 2.623986821036294
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 64
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8459671391811796
+      y: 2.7138246619604995
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 65
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.840101796246661
+      y: 2.8050044678291073
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 66
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8343612560581153
+      y: 2.8948486435731664
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 67
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8117662796518599
+      y: 2.9628721893164376
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 68
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8347581944890383
+      y: 3.0663117587038373
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 69
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.839546259729279
+      y: 3.154097757064456
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 70
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.84572211072242
+      y: 3.234942905107788
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 71
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8569535594069888
+      y: 3.3201470406422002
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 72
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8670877545788667
+      y: 3.4161110216514987
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 73
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8796094911921144
+      y: 3.503362918954205
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 74
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8945417277417609
+      y: 3.580992313802522
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 75
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9119696160486308
+      y: 3.665934843990216
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 76
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9289645059289908
+      y: 3.7522682797445515
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 77
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9479229966730802
+      y: 3.8434942712725473
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 78
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9643893282945302
+      y: 3.9300417904156673
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 79
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9764467915840507
+      y: 4.016386953210071
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 80
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9917342810143976
+      y: 4.105792321032652
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 81
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.005620313356999
+      y: 4.193588091585243
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 82
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.018750487396351
+      y: 4.282488238604646
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 83
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.016041809499147
+      y: 4.363083602472899
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 84
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0156079375572484
+      y: 4.453870628721414
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 85
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.020786225808605
+      y: 4.539231950562675
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 86
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0369214467852506
+      y: 4.627121870488554
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 87
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.043939784455767
+      y: 4.713048765875936
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 88
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0456373259910947
+      y: 4.801383063861489
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 89
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.05125234561371
+      y: 4.887712951644672
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 90
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0551960609491453
+      y: 4.9760543017011605
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 91
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0596930225692067
+      y: 5.063481197457494
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 92
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0525156188219036
+      y: 5.15081107907873
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 93
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.057092726211467
+      y: 5.238980660706285
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 94
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.046361336716588
+      y: 5.324844813512528
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 95
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0525465410036983
+      y: 5.415252847308968
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 96
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0406897361812018
+      y: 5.504577104503416
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 97
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0291321037250216
+      y: 5.5843318957972645
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 98
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0236469532076424
+      y: 5.670599000822202
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 99
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0127958760104443
+      y: 5.757478123801348
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 100
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0043146161018055
+      y: 5.854016117056942
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 101
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9932425619744663
+      y: 5.932868867438118
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 102
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9750407766128704
+      y: 6.01864007401721
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 103
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9509077702486572
+      y: 6.1054042093942
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 104
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.935556267512042
+      y: 6.197697334465171
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 105
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9148685867322517
+      y: 6.281218024882975
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 106
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8879308251834568
+      y: 6.367005863687277
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 107
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8693209687996692
+      y: 6.45539204023663
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 108
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8331342454836261
+      y: 6.540696031953391
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 109
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8013077673531772
+      y: 6.618819689480318
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 110
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.7651776015068263
+      y: 6.701356085993088
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 111
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.7257089864297757
+      y: 6.784145117607843
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 112
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.6777769080222846
+      y: 6.86457086028289
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 113
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.632473568697221
+      y: 6.933951344831477
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 114
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.5708873614628212
+      y: 7.00656324397981
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 115
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.5163520698084105
+      y: 7.070391125162202
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 116
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.4455617894517603
+      y: 7.137120789013475
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 117
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.3817152746383816
+      y: 7.190729815997697
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 118
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.305179355953
+      y: 7.244296332006802
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 119
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.2267935145096482
+      y: 7.288723890802387
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 120
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.1437760046842294
+      y: 7.318693048681892
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 121
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.0549936723565396
+      y: 7.3511583852846245
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 122
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.9724027604524144
+      y: 7.367569405750767
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 123
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.8833671698788698
+      y: 7.3832982332287616
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 124
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.7976369179630254
+      y: 7.397225464663225
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 125
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.7124363268190637
+      y: 7.402923150599142
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 126
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.6265806730547688
+      y: 7.413413049148582
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 127
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.5340853708722022
+      y: 7.416201416008599
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 128
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.44221989896987973
+      y: 7.411368133543594
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 129
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.35491877157937574
+      y: 7.398419504358552
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 130
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.2715975457526246
+      y: 7.383196955692835
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 131
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.18437892659858016
+      y: 7.354246062086739
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 132
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.10034531247292439
+      y: 7.319668236213038
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 133
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.02215729756166791
+      y: 7.2786344811604415
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 134
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.04231683756900378
+      y: 7.230446826863807
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 135
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.11029915339018082
+      y: 7.177255679239318
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 136
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.17203763015681306
+      y: 7.113964996413347
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 137
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.22631671622455077
+      y: 7.0463841924753225
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 138
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.2681092223058131
+      y: 6.975588356934604
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 139
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.30036682660801206
+      y: 6.8943918052078095
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 140
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.3212980933778551
+      y: 6.82107256481319
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 141
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.3747456948459493
+      y: 6.758049739070827
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 142
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.43115512239541454
+      y: 6.694344515915599
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 143
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.48433113028908514
+      y: 6.637819444285641
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 144
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.5496160419808184
+      y: 6.577674014334379
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 145
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.6236331894062856
+      y: 6.516375665576227
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 146
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.6659938711962132
+      y: 6.444054581788153
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 147
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7175095959566028
+      y: 6.365962557749901
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 148
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7513635481900595
+      y: 6.2974217308519425
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 149
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7869486109672714
+      y: 6.213317438300098
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 150
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8025499183719533
+      y: 6.126625825014887
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 151
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8122925824385332
+      y: 6.03403447680318
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 152
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8150374927412475
+      y: 5.948615637783952
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 153
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8326159628380772
+      y: 5.859263007105199
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 154
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.822335324781221
+      y: 5.767557760831939
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 155
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8267943847673056
+      y: 5.689983963201826
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 156
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8306103046682639
+      y: 5.594603853813906
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 157
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8251145820179087
+      y: 5.499402982872177
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 158
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8046046168448947
+      y: 5.412217211446993
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 159
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7873899777035153
+      y: 5.322985405281016
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 160
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.747195273947852
+      y: 5.23894971678122
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 161
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7021023577518385
+      y: 5.168460798609946
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 162
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.6511623419820447
+      y: 5.099281623088806
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 163
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.6152036088882651
+      y: 5.021384978718188
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 164
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.5574294380597024
+      y: 4.94833282937696
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 165
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.49317172805918985
+      y: 4.890322060335237
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 166
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.4339942952448495
+      y: 4.823129652506223
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 167
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.353207116546692
+      y: 4.77391414155012
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 168
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.28342895528516193
+      y: 4.717329987417866
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 169
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.21986107820086526
+      y: 4.657202175389687
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 170
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.15801051516340167
+      y: 4.606132124821199
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 171
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.09638963234299548
+      y: 4.545679894268357
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 172
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.03947397409247059
+      y: 4.483896859961251
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 173
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.010271780396514447
+      y: 4.417279967721215
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 174
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.05679613191363918
+      y: 4.35756035361253
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 175
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.10938720825808737
+      y: 4.276947744091256
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 176
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.13482040472428491
+      y: 4.205908973590941
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 177
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.17318533957641777
+      y: 4.130331005244392
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 178
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.1952096480584068
+      y: 4.054890940623877
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 179
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.21680647752652116
+      y: 3.9713692336330717
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 180
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.2148069417657519
+      y: 3.9043085925237486
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 181
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.21407511621919814
+      y: 3.8247406783802487
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 182
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.2085772523897043
+      y: 3.7400705699737835
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 183
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.19117415113642283
+      y: 3.6645811364584353
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 184
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.17697081351467886
+      y: 3.5884429445000747
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 185
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.14423979455494612
+      y: 3.5212468287459613
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 186
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.08744081283860469
+      y: 3.4645722405566985
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 187
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.0366619547246627
+      y: 3.4026747790410155
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 188
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.004240935019800941
+      y: 3.3119379171903414
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 189
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.05945515273413483
+      y: 3.2746445469704217
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 190
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.09500450610207697
+      y: 3.2021421813357773
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 191
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.1753070287903438
+      y: 3.1855932940903853
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 192
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.25116672091096864
+      y: 3.127229113108733
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 193
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.30594870082057307
+      y: 3.1118055483409193
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 194
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.3600807759463282
+      y: 3.092314291614091
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 195
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.4551817652518742
+      y: 3.0406389701047716
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 196
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.5335477024518852
+      y: 2.9934241253437652
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 197
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.5894332178114378
+      y: 2.951502718952645
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 198
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.6699635653190034
+      y: 2.8784763576175894
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 199
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7263085362301186
+      y: 2.81184264042759
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 200
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7675310160553198
+      y: 2.7548949762381514
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 201
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8110073767151038
+      y: 2.6821064742713605
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 202
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8481588570830643
+      y: 2.607021548096674
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 203
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8786673466822432
+      y: 2.5224752572643236
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 204
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.9028182917278904
+      y: 2.434409636378843
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 205
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.9113953950660892
+      y: 2.3524188944839173
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 206
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.9174025924716798
+      y: 2.2625292870899982
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 207
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.9134110309897414
+      y: 2.1725754264164983
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 208
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.9007157491733017
+      y: 2.0853403806093938
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 209
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8864095946326919
+      y: 1.98270079668625
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 210
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8515382855762113
+      y: 1.9165786375026281
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 211
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.8114600217792496
+      y: 1.8352398040160398
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 212
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7660542224470025
+      y: 1.7557201703692606
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 213
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.7112575960171327
+      y: 1.6840505261853103
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 214
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.6542573008743133
+      y: 1.6135441847759093
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 215
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.5930303818249809
+      y: 1.551369909962499
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 216
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.5215649318686948
+      y: 1.4954306210339328
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 217
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.45662496054330054
+      y: 1.4377790336880407
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 218
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.3726951018927111
+      y: 1.3970554803009756
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 219
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.28946365101332827
+      y: 1.351546618583982
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 220
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.206067463553218
+      y: 1.3169480580537616
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 221
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.12207253684399912
+      y: 1.289428763747991
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 222
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: -0.033981642738213476
+      y: 1.2723936433259275
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 223
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.05422805144999169
+      y: 1.2619039932594798
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 224
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.1427563634583463
+      y: 1.261179765715966
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 225
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.22726427448947759
+      y: 1.266450433235325
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 226
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.314872773284662
+      y: 1.2761843956648942
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 227
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.40189899126823814
+      y: 1.2898617470018163
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 228
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.4887127362736728
+      y: 1.309634188348684
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 229
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.572101330177725
+      y: 1.3368098187624615
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 230
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.6542900815832288
+      y: 1.3719394897675938
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 231
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.7258184624187918
+      y: 1.417676443303697
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 232
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.7874965605170631
+      y: 1.4556673778402252
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 233
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.8589158511052486
+      y: 1.5229825805405504
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 234
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.9203548309823236
+      y: 1.596880447849616
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 235
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 0.9964395815159633
+      y: 1.6050395379780809
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 236
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.0609401103294562
+      y: 1.6305159186980327
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 237
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.1330924019866075
+      y: 1.6198356354481231
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 238
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.213652998465163
+      y: 1.633466603868999
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 239
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.2861106957164787
+      y: 1.6328872180520297
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 240
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.3793405203989164
+      y: 1.6821388495979295
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 241
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.4682506476942867
+      y: 1.7029051237351538
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 242
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.5406573657744174
+      y: 1.7489158659223076
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 243
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.609218559665769
+      y: 1.8110158757607224
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 244
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.6748916215507723
+      y: 1.8663669274159111
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 245
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.7375688800685094
+      y: 1.9265953140110943
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 246
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.784813330127253
+      y: 1.968647623402841
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 247
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8466174634839736
+      y: 2.064295111748646
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 248
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.8885652125432693
+      y: 2.146477436577281
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 249
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9173464342994118
+      y: 2.1962496249050845
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 250
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.96112024632646
+      y: 2.288466504681511
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 251
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9883232674524933
+      y: 2.3860913247073596
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 252
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 1.9963151878771892
+      y: 2.4681289436807905
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 253
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0013807167879833
+      y: 2.5332114882025007
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 254
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0011657623608805
+      y: 2.5782107905076983
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 255
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0060999660244114
+      y: 2.6059922291415547
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 256
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0064308337200183
+      y: 2.625457496785774
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 257
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0061641237347496
+      y: 2.639735998986137
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 258
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.006468467861921
+      y: 2.6483392304981552
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 259
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.00679150281828
+      y: 2.650850651425151
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 260
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0050350902584158
+      y: 2.6510781946339756
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 261
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0051498853839242
+      y: 2.6492000113372107
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 262
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0070634858705176
+      y: 2.647412171958699
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 263
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.008504583868686
+      y: 2.647244544434969
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 264
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.006093520746454
+      y: 2.647122686537221
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 265
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0090818000064754
+      y: 2.6476455132393544
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 266
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.006875358533169
+      y: 2.6466452428633676
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 267
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.007349710319218
+      y: 2.6475657781829987
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 268
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.005007585279433
+      y: 2.6479862222343638
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 269
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0073146068490333
+      y: 2.6473806299256384
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 270
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0058191766873734
+      y: 2.6475384938602016
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 271
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0053464199144626
+      y: 2.647405846724088
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 272
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0065541117322403
+      y: 2.6470612369023754
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 273
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0078440667336395
+      y: 2.6469857989957446
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 274
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.005660834787201
+      y: 2.6479508492260337
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 275
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.007567919555204
+      y: 2.646989498306453
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 276
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.006938802687439
+      y: 2.6473851754444127
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 277
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.006943083573896
+      y: 2.646759121660986
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 278
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0073530258992043
+      y: 2.6473557048526057
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 279
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0061748406672915
+      y: 2.6469433470084325
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 280
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0069297569007047
+      y: 2.646280740944948
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 281
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.004894642195884
+      y: 2.64757110226579
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 282
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.006879877915583
+      y: 2.6468862192153413
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 283
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0063642380361197
+      y: 2.648243526441095
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 284
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0056289440996364
+      y: 2.6470912828576387
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 285
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0065546418298745
+      y: 2.6478849341354267
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 286
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0072975826314474
+      y: 2.6470367046767835
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 287
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0056032638836014
+      y: 2.6467628923762305
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 288
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0084956487880654
+      y: 2.6470480458408505
+      z: 0.0
+- header:
+    frame_id: map
+    seq: 289
+    stamp:
+      secs: 1770133509
+      nsecs: 955951560
+  pose:
+    orientation:
+      w: 1.0
+      x: 0.0
+      y: 0.0
+      z: 0.0
+    position:
+      x: 2.0074021755903693
+      y: 2.6474038152049584
+      z: 0.0

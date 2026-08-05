@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>kal_perception</name>
+  <version>1.0.0</version>
+  <description>A very simple image manipulation library to showcase the workflow of implementing it.</description>
+
+  <license>BSD</license>
+  <maintainer email="nick.lelarge@kit.edu">Nick Le Large</maintainer>
+  <maintainer email="udryy@student.kit.edu">Amirhossein Soleimani Aminabadi</maintainer>
+  <author email="nick.lelarge@kit.edu">Nick Le Large</author>
+  <url type="repository">https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/kal_perception</url>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <test_depend>gtest</test_depend>
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <depend>libopencv-dev</depend>
+
+  <export>
+    <!-- Other tools can request additional information be placed here -->
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

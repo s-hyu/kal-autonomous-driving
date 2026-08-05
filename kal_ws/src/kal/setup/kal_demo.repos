@@ -1,0 +1,25 @@
+repositories:
+  src/kal:
+    type: git
+    url: https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/kal.git
+    version: ros2_dev
+  src/kal_controller:
+    type: git
+    url: https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/kal_controller.git
+    version: ros2_dev
+  src/kal_controller_ros_tool:
+    type: git
+    url: https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/kal_controller_ros_tool.git
+    version: ros2_dev
+  src/kal_trajectory_planner:
+    type: git
+    url: https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/kal_trajectory_planner.git
+    version: ros2_dev
+  src/kal_trajectory_planner_ros_tool:
+    type: git
+    url: https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/kal_trajectory_planner_ros_tool.git
+    version: ros2_dev
+  src/path_generator_ros_tool:
+    type: git
+    url: https://gitlab.mrt.kit.edu/kognitive_automobile_labor/shared/path_generator_ros_tool.git
+    version: ros2_dev

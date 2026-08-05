@@ -1,0 +1,56 @@
+planning:
+  ros__parameters:
+    verbosity: info
+
+    # Timer frequency [Hz]
+    timer_rate: 10.0
+    lane_input_timeout_s: 1.5
+    use_global_map_reference: true
+
+    # Planner parameters
+    desired_speed: 1.5
+    avoidance_turn_speed: 0.7
+    cone_corridor_speed: 0.5
+    trajectory_length: 2.0
+    trajectory_num_of_points: 50
+    path_convergence_length_m: 0.35
+    max_reference_lateral_error_m: 0.8
+    obstacle_lookahead_distance: 2.2
+    obstacle_safety_margin: 0.03
+    current_lane_half_width: 0.0
+    left_avoidance_offset: 0.40
+    lane_change_length_m: 1.2
+    return_lane_change_length_m: 2.0
+    lane_change_convergence_length_m: 0.0
+    planning_wheel_base_m: 0.29
+    planning_steering_angle_limit_rad: 0.34
+    lane_change_curvature_safety_factor: 0.75
+    # Lane-change completion tolerance: the borrow/return is only reported complete once
+    # the ego is within this lateral distance of the target lane centre. Smaller = the
+    # shaped transition curve stays active longer -> less overshoot past the centre line
+    # (must stay above the steady-state lateral tracking error to trigger reliably).
+    lane_reached_tolerance_m: 0.06
+    pass_clearance_distance: 0.4
+    return_lane_lookahead_distance: 2.0
+    stop_distance_before_target: 0.3
+    cone_corridor_activation_lookahead_m: 2.5
+    cone_corridor_lane_gate_m: 0.30
+    # Freeze the near confirmed prefix; only blend in genuinely longer updates.
+    cone_corridor_stable_lookahead_m: 0.40
+    cone_corridor_update_blend_m: 0.40
+    cone_corridor_min_extension_m: 0.05
+    obstacle_clear_frames: 8
+    return_lane_frames: 8
+    vehicle_width: 0.27
+    vehicle_length: 0.40
+    obstacle_width: 0.27
+    obstacle_length: 0.40
+    lane_width: 0.40
+
+    # TF 
+    map_frame: map
+    vehicle_frame: vehicle_rear_axle
+    
+    # Queues
+    path_subscriber_queue_size: 5
+    trajectory_publisher_queue_size: 5

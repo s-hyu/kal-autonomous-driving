@@ -1,0 +1,12 @@
+planning:
+  ros__parameters:
+    verbosity: debug
+
+    timer_rate: 10.0
+
+    desired_speed: 2.0
+    trajectory_length: 2.0
+    trajectory_num_of_points: 50
+
+    path_subscriber_queue_size: 5
+    trajectory_publisher_queue_size: 5
