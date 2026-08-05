@@ -6,7 +6,7 @@ The system combines camera-based perception, a bird's-eye-view scene model, traj
 
 ## Demo
 
-[▶ Watch the successful vehicle run](assets/video.mp4)
+https://github.com/user-attachments/assets/5a99c14d-d32e-41ae-846c-24a423be6973
 
 ## What We Built
 
